@@ -1,0 +1,4 @@
+<config>
+	<settings verbose="true"/>
+	<database url="jdbc:mysql://localhost:3306/fisio" user="root" password="070901"/>
+</config>
